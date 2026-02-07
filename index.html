@@ -1,0 +1,144 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Rose Day Awwwdhieee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="lock">
+    <div class="lock-card">
+      <h1 id="lockTitle"></h1>
+      <p>Enter secret code</p>
+      <input type="password" id="code" placeholder="Hint: What I love calling you 😘">
+      <p id="lockMsg" class="lock-msg"></p>
+      <button type="button" class="btn" id="unlockBtn">Unlock</button>
+    </div>
+  </div>
+
+  <div id="progressWrap"><div id="progress"></div></div>
+  <div id="floatingRoses" aria-hidden="true"></div>
+  <div id="blossomLayer" aria-hidden="true"></div>
+
+  <main class="container">
+    <section id="step1" class="step active">
+      <h1>Happy Rose Day Awwwdhieee</h1>
+      <p id="introTyped"></p>
+      <button type="button" class="btn" data-next="2">Start</button>
+    </section>
+
+    <section id="step2" class="step">
+      <h1>Mini Love Quiz</h1>
+      <p class="quiz-q">Who loves you the most in this world?</p>
+      <div class="quiz-options" data-quiz="q1">
+        <button type="button" class="choice" data-quiz="q1">A secret admirer</button>
+        <button type="button" class="choice" data-quiz="q1">Someone from another galaxy</button>
+        <button type="button" class="choice" data-quiz="q1">A mysterious person</button>
+      </div>
+      <p id="q1Hint" class="quiz-hint"></p>
+      <button type="button" class="btn" id="q1Next" data-next="3" disabled>Next</button>
+    </section>
+
+    <section id="step3" class="step">
+      <p class="tiny">The answer is</p>
+      <h1 class="big-me">ME <span class="me-emoji">❤️</span></h1>
+      <button type="button" class="btn" data-next="4">Continue</button>
+    </section>
+
+    <section id="step4" class="step">
+      <h1>Mini Love Quiz</h1>
+      <p class="quiz-q">Who thinks you are the most beautiful girl ever?</p>
+      <div class="quiz-options" data-quiz="q2">
+        <button type="button" class="choice" data-quiz="q2">Maybe a poet</button>
+        <button type="button" class="choice" data-quiz="q2">Maybe a painter</button>
+        <button type="button" class="choice" data-quiz="q2">Maybe your fan club</button>
+      </div>
+      <p id="q2Hint" class="quiz-hint"></p>
+      <button type="button" class="btn" id="q2Next" data-next="5" disabled>Next</button>
+    </section>
+
+    <section id="step5" class="step">
+      <p class="tiny">Again, the answer is</p>
+      <h1 class="big-me">ME <span class="me-emoji">😍</span></h1>
+      <button type="button" class="btn" data-next="6">Continue</button>
+    </section>
+
+    <section id="step6" class="step">
+      <h1>Mini Love Quiz</h1>
+      <p class="quiz-q">Who is lucky to have you?</p>
+      <div class="quiz-options" data-quiz="q3">
+        <button type="button" class="choice" data-quiz="q3">A superhero</button>
+        <button type="button" class="choice" data-quiz="q3">A magician</button>
+        <button type="button" class="choice" data-quiz="q3">Someone chosen by destiny</button>
+      </div>
+      <p id="q3Hint" class="quiz-hint"></p>
+      <button type="button" class="btn" id="q3Next" data-next="7" disabled>Next</button>
+    </section>
+
+    <section id="step7" class="step">
+      <p class="tiny">Final answer</p>
+      <h1 class="big-me">ME <span class="me-emoji">😘</span></h1>
+      <button type="button" class="btn" data-next="8">Continue</button>
+    </section>
+
+    <section id="step8" class="step">
+      <h1>Choose Roses</h1>
+      <p>Tap to select your favorite types. Pick at least 3.</p>
+      <div id="roseGrid" class="rose-grid"></div>
+      <p id="roseWarn" class="warn"></p>
+      <button type="button" class="btn" id="analyzeBtn">Reveal Personality</button>
+    </section>
+
+    <section id="step9" class="step">
+      <h1>Your Personality</h1>
+      <div id="personality" class="message-box"></div>
+      <button type="button" class="btn" data-next="10">Next</button>
+    </section>
+
+    <section id="step10" class="step">
+      <h1>Love Meter</h1>
+      <div class="love-wrap">
+        <div id="loveValue">0%</div>
+      </div>
+      <p id="loveMsg"></p>
+      <button type="button" class="btn" data-next="11">Next</button>
+    </section>
+
+    <section id="step11" class="step">
+      <h1>Bonus Petals</h1>
+      <p>Tap petals for extra compliments.</p>
+      <div class="petal-buttons">
+        <button type="button" class="petal-btn" data-text="Your confidence is iconic.">Petal 1</button>
+        <button type="button" class="petal-btn" data-text="Your caring heart makes people feel safe.">Petal 2</button>
+        <button type="button" class="petal-btn" data-text="Your fun vibe turns normal moments into memories.">Petal 3</button>
+        <button type="button" class="petal-btn" data-text="Your bossy side is both cute and powerful.">Petal 4</button>
+        <button type="button" class="petal-btn" data-text="Your smile can fix even the worst day.">Petal 5</button>
+        <button type="button" class="petal-btn" data-text="You are wild, warm, and wonderfully lovable.">Petal 6</button>
+        <button type="button" class="petal-btn" data-text="You make ordinary moments feel magical.">Petal 7</button>
+        <button type="button" class="petal-btn" data-text="You are the softest heart with the strongest spirit.">Petal 8</button>
+      </div>
+      <p id="bonusText" class="bonus-text">Pick any petal.</p>
+      <button type="button" class="btn" data-next="12">Final Surprise</button>
+    </section>
+
+    <section id="step12" class="step">
+      <h1>My Beautiful Awwwdhieee</h1>
+      <p>The roses you chose were beautiful...</p>
+      <p class="final-bold">But not as beautiful as YOU.</p>
+      <img
+        src="assets/main.jpeg"
+        class="final-img"
+        alt="Placeholder image, replace with her photo"
+      >
+      <p class="final-note">Forever yours.</p>
+      <button type="button" class="btn secondary" id="restartBtn">Replay</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
